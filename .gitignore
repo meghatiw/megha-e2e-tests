@@ -1,0 +1,54 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs (IntelliJ)
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Maven / Java build
+target/
+build/
+dist/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven surefire / test reports
+surefire-reports/
+test-output/
+reports/
+cucumber-report.html
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+tmp/
+logs/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# Environment / secrets
+.env
+.env.local
+credentials.properties
+
+# Selenium / WebDriver binaries
+chromedriver
+chromedriver.exe
+geckodriver
+geckodriver.exe
+IEDriverServer.exe
+drivers/
+
+# Misc
+.vscode/
+node_modules/
